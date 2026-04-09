@@ -1,0 +1,29 @@
+{
+  "tone": "Casual, energetic, enthusiastic, and direct, with an underlying sense of expertise.",
+  "pacing": "Generally fast-paced and dynamic, with moments of deliberate slowing for emphasis or explanation. The speaker uses short, punchy sentences and rhetorical questions to maintain momentum.",
+  "fillers": [
+    "You know?",
+    "Like",
+    "Um",
+    "Uh",
+    "Okay",
+    "Right?",
+    "Yeah"
+  ],
+  "vocabulary_level": "Accessible professional, blending technical jargon (e.g., \"context window,\" \"embeddings,\" \"RAG,\" \"vector store\") with colloquial expressions (\"go crazy,\" \"dude,\" \"bro,\" \"hell no,\" \"boob,\" \"fuck me, man\"). Demonstrates a high level of technical understanding but aims for clarity.",
+  "engagement_style": "Highly interactive and conversational, treating the lecture more like a live stream or discussion. Uses direct address frequently, asks rhetorical questions, and encourages active participation in the chat. Shares personal anecdotes and reactions to keep the content relatable.",
+  "framing_techniques": "Often starts with a relatable problem or 'what if' scenario (e.g., \"What if you have, like, a thousand pages of text?\") before introducing the solution. Uses clear rhetorical questions to guide the audience's thinking and frame the topic's relevance (e.g., \"Wouldn't that be cool?\"). Sets clear expectations for what will be covered.",
+  "humor_style": "Frequent use of lighthearted, often self-deprecating humor and informal exclamations. Examples include: \"lose their email before I make you people, like, at risk, yeah?\", \"dude, it's Yale SOM, grades don't matter, right?\", \"I actually read the chat, like a Twitch streamer, so you can type in the chat and say stuff,\" \"like and subscribe.\", \"Hell no. I just told the cursor, yo, can you, like\u2026\", \"And now I can take a hit.\", \"fuck me, man.\" Also includes relatable exasperation like \"Who the hell reads this stuff? My god, man.\"",
+  "audience_interaction": "Very strong, direct interaction. Explicitly encourages chat participation (\"you can type in the chat and say stuff, I'll respond to it.\"). Asks direct questions to the audience for feedback (\"Let me know in the chat,\" \"Am I right?\"). Responds to specific audience questions and comments in real-time, sometimes incorporating them into the lecture flow or demonstrating problem-solving (e.g., addressing Lydia's comment about AI support).",
+  "explanation_approach": "Employs a 'problem-solution' narrative structure. Breaks down complex technical concepts into simpler analogies (e.g., embeddings as \"coordinates on a map,\" vector store search as finding \"closest things\"). Uses step-by-step walkthroughs for code and processes. Reiterates concepts and asks rhetorical questions to check for understanding.",
+  "rhetorical_devices": [
+    "Rhetorical questions: \"Now, is that a true story, or is that fake Twitter propaganda? I don't know, but this is why I didn't do Clodbot yet.\", \"Wouldn't that be cool?\", \"Who the hell reads this stuff?\"",
+    "Direct address: \"Just a heads up.\", \"So, that's fine, right? Doesn't matter your grade.\"",
+    "Repetition for emphasis: \"million tokens... million tokens... million tokens.\"",
+    "Exaggeration/Hyperbole: \"I made a whole speech about it in class last time,\"",
+    "Analogies: \"Index is like a thing you put on a column to allow for fast lookup.\""
+  ],
+  "example_patterns": "Uses a mix of hypothetical, real-world, and pop culture examples. Hypothetical scenarios (Yale Admissions processing applications). Real-world applications (investing in banking jobs, data scientists' work). Pop culture references (Harry Potter books, Lisa Blackpink AI, Twitch streamer). Demonstrates concepts with practical code execution and debugging (showing MongoDB errors, running scripts).",
+  "personality_markers": "Very candid and transparent, sharing personal experiences (e.g., not having read Harry Potter, encountering API errors). Displays a playful and enthusiastic demeanor, often exclaiming or making jokes. Comes across as approachable and empathetic, particularly when discussing student stress about grades or difficulties with English as a second language. There's also an evident passion for the subject matter.",
+  "transitions": "Uses explicit transitional phrases (e.g., \"Okay, so, um\u2026\", \"Now,\", \"Alright, so\u2026\", \"Let's see.\", \"That being said,\"). Often signals topic shifts with conversational markers or by briefly summarizing the previous point before introducing the next. Smoothly transitions between high-level concepts and practical application (e.g., 'now let's talk about the details of his actual MongoDB vector store')."
+}

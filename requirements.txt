@@ -1,0 +1,7 @@
+google-genai
+pymupdf
+python-docx
+python-dotenv
+pydub
+audioop-lts
+Pillow
